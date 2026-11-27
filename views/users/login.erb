@@ -1,0 +1,13 @@
+    <% if @error %>
+    <p class="error"><%= @error %></p>
+<% end %>
+
+<form method="post" action="/login">
+    <label for="username">Username:</label><br>
+    <input type="text" id="username" name="username" autocomplete="username" required autofocus><br>
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password" autocomplete="password" required>
+    <input type="submit" value="Submit">
+</form>
+
+<p>Don't have an account? <a href="/register">Register</a></p>

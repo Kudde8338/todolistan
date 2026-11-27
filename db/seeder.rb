@@ -27,7 +27,7 @@ db.execute('CREATE TABLE lists (
 
 db.execute('CREATE TABLE users (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
-            name TEXT NOT NULL,
+            username TEXT NOT NULL UNIQUE,
             password TEXT NOT NULL)')
 
 db.execute('CREATE TABLE list_task_relations (

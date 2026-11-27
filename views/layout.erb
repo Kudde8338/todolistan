@@ -1,12 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Todolistan</title>
-    <link rel="stylesheet" type="text/css" href="/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumo</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" type="text/css" href="/style.css">
 </head>
-<body>
+
+<body style="margin: 0;">
+  <header
+    style="background-color: black; color: white; display: flex; justify-content: space-between; align-items: center; height: 60px;">
+    <a href="/" style="color: white; text-decoration: none;">
+      <img src="img/logo.svg" alt="" height="32">
+      <span>Lumo</span>
+    </a>
+    <% if current_user %>
+      <a href="/logout" class="logout">Log out</a>
+      <% else %>
+        <div>
+          <a href="/login" class="login">Log in</a>
+          <a href="/register" class="login">Register</a>
+        </div>
+        <% end %>
+  </header>
   <%= yield %>
 </body>
+
 </html>
